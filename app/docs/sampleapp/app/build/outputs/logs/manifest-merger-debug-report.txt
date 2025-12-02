@@ -1,0 +1,875 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:2:1-31:12
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:2:1-31:12
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:2:1-31:12
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:2:1-31:12
+MERGED from [io.realm:realm-android-library:10.15.1] /Users/vaughngigataras/.gradle/caches/transforms-4/d3d64caba90eb9082a4b5dbad092d6e7/transformed/jetified-realm-android-library-10.15.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9ffae31e00d725d52a74c3a91c9eb2a8/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/721f0911c0fc7e3fe1c470eadd379d07/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ef7d391139e69d9f631f9d8446e9cf3f/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/77c64cc9e4af3417ee10e761ff28e8e7/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/vaughngigataras/.gradle/caches/transforms-4/e14a74656817e47507467d13c240df69/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c6d16850e193ee76ea7ef2ac3f7fbd4d/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/df07ee5abb116731ec11679111ee3a5f/transformed/legacy-support-v4-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a8815a642d5e47174ad122ac283fce59/transformed/recyclerview-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vaughngigataras/.gradle/caches/transforms-4/40bf9171bad0dd4865937e378db02122/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/vaughngigataras/.gradle/caches/transforms-4/8a4be2f42538b7c3e8ca83b20a6a9da6/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f35ede8723bb6126d21e0d7496f4107b/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/08d53bbeb60706768776515eceef304d/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f3ac45de95c96283014bfe5cabd59a6c/transformed/jetified-core-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/eae6b3dd7c9d439c7a5449aed4bef5df/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.media:media:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/21a004bb8be2589f96a79a0256150f08/transformed/media-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/881e6796a54e023d1f58e16bed32732d/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/vaughngigataras/.gradle/caches/transforms-4/34f1fc1d23dbf1218ee7e3ddb3ecf5fd/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ec77d48d5003de42a6912c11bae44f0a/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/44a4e60fffffb622a40783c3ce3e6536/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ebbad43a85b81150a5c40b50bd2c819e/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/822ca782837aaaa6c4e91c048e822500/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9d468704a6286e41600e036012cc16bd/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/586d444b6eabfa67103c0aecf3414243/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/dcb9a402ebc73323087f5fea0fd9abc0/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a59d8daf2831dac4eb53334e2ed4546f/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/59c7fd212f837da3983bdef3ff9b2a5f/transformed/slidingpanelayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9be6a0a8a4c38ea807f12a3a33ab6d74/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/0f726d90a84e5efa29707b9388db9bd3/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/12a4951dcee871d4f6fbb642218a9a82/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/790b923bf1091bb9db710d75db3dd0df/transformed/jetified-lifecycle-service-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/5bf5e0ff9bd3cbd000858833e5a3d85f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/a5f88f75dc2bc8068c38ab09af7fc77c/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/1632d6b886a29abafd4cb226726301fb/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/1c9e5ecaa0885f3e79f3d45b9416483e/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/27fee745b09d3cbe2efd70a756d7ed77/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/2c919e40fd31599fd076156409d0892b/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:3:1-25:12
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:2:1-70:12
+MERGED from [:iPclBridge:] /Users/vaughngigataras/.gradle/caches/transforms-4/0ebfd0b4042452bf60b906ab71f59393/transformed/jetified-iPclBridge/AndroidManifest.xml:2:1-9:12
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:2:1-16:12
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:2:1-12:12
+MERGED from [:rba_sdk:] /Users/vaughngigataras/.gradle/caches/transforms-4/382535e3005990c5425efbf73b903638/transformed/jetified-rba_sdk/AndroidManifest.xml:2:1-6:12
+MERGED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:2:1-12:12
+MERGED from [:ux-server-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/cd74e5bc94961807cab63f68c99d1050/transformed/jetified-ux-server-release-22.01.06.01-0010/AndroidManifest.xml:2:1-9:12
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:17:1-56:12
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.3] /Users/vaughngigataras/.gradle/caches/transforms-4/cdccecfbf35eb770635d7769d58696d3/transformed/jetified-relinker-1.4.3/AndroidManifest.xml:2:1-7:12
+MERGED from [io.reactivex.rxjava2:rxandroid:2.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/26473664398bb13d936eb6e22561f110/transformed/jetified-rxandroid-2.1.1/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/5a936f228922822e3f07f27273a264de/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a3a178f31ce11b97d9a928cef7b2f8cc/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f081759231f0f855f4cbcf9b997af0e8/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/437be36316ded26afb7193d97be7d7a4/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/4330ef12423e3f48a14b1f7cc49f3e1d/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a02f95629eaafc52e850ec865747d79d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/5cd6a6e07dbc79e413b1cdbedf660318/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/563e08039418d1f2e7b9041364d866a2/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/0ac3f998c3f2cd8e2b4d1691673b534f/transformed/jetified-tracing-ktx-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/6927c0e03fa81ace01fdb87b926af305/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/4ed615304c255fe96f4416689b5df4a7/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9353cce32bfdf7f2bf751bed31268fb8/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ba3a9a72d877e8b88f09c2efb36bb80f/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:4:5-35
+		INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:6:5-29:19
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:6:5-29:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9ffae31e00d725d52a74c3a91c9eb2a8/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9ffae31e00d725d52a74c3a91c9eb2a8/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/77c64cc9e4af3417ee10e761ff28e8e7/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/77c64cc9e4af3417ee10e761ff28e8e7/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:23:5-68:19
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:23:5-68:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:46:5-54:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:46:5-54:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/437be36316ded26afb7193d97be7d7a4/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/437be36316ded26afb7193d97be7d7a4/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:8:9-35
+	android:label
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:7:9-41
+	android:roundIcon
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:7:42-81
+	android:icon
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:6:45-79
+	android:allowBackup
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:6:18-44
+		REJECTED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:24:9-35
+	android:theme
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:8:36-67
+	tools:replace
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:9:9-75
+activity#com.vantiv.sampleapp.master.MasterActivity
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:10:9-18:20
+	android:label
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:10:57-89
+	android:exported
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:12:13-36
+	android:theme
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:11:13-56
+	android:name
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:10:19-56
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:13:13-17:29
+action#android.intent.action.MAIN
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:16:27-74
+activity#com.vantiv.sampleapp.master.DetailActivity
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:19:9-24:20
+	android:parentActivityName
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:20:13-64
+	android:label
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:19:57-98
+	android:theme
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:21:13-56
+	android:name
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:19:19-56
+meta-data#android.support.PARENT_ACTIVITY
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:22:13-23:78
+	android:value
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:23:17-75
+	android:name
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:22:24-70
+activity#com.vantiv.sampleapp.master.HostedPaymentsWebViewActivity
+ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:25:9-28:20
+	android:windowSoftInputMode
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:27:13-52
+	android:name
+		ADDED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:26:13-65
+uses-sdk
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+MERGED from [io.realm:realm-android-library:10.15.1] /Users/vaughngigataras/.gradle/caches/transforms-4/d3d64caba90eb9082a4b5dbad092d6e7/transformed/jetified-realm-android-library-10.15.1/AndroidManifest.xml:5:5-44
+MERGED from [io.realm:realm-android-library:10.15.1] /Users/vaughngigataras/.gradle/caches/transforms-4/d3d64caba90eb9082a4b5dbad092d6e7/transformed/jetified-realm-android-library-10.15.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9ffae31e00d725d52a74c3a91c9eb2a8/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9ffae31e00d725d52a74c3a91c9eb2a8/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/721f0911c0fc7e3fe1c470eadd379d07/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/721f0911c0fc7e3fe1c470eadd379d07/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ef7d391139e69d9f631f9d8446e9cf3f/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ef7d391139e69d9f631f9d8446e9cf3f/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/77c64cc9e4af3417ee10e761ff28e8e7/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/77c64cc9e4af3417ee10e761ff28e8e7/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/vaughngigataras/.gradle/caches/transforms-4/e14a74656817e47507467d13c240df69/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/vaughngigataras/.gradle/caches/transforms-4/e14a74656817e47507467d13c240df69/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c6d16850e193ee76ea7ef2ac3f7fbd4d/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c6d16850e193ee76ea7ef2ac3f7fbd4d/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/df07ee5abb116731ec11679111ee3a5f/transformed/legacy-support-v4-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/df07ee5abb116731ec11679111ee3a5f/transformed/legacy-support-v4-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a8815a642d5e47174ad122ac283fce59/transformed/recyclerview-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a8815a642d5e47174ad122ac283fce59/transformed/recyclerview-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vaughngigataras/.gradle/caches/transforms-4/40bf9171bad0dd4865937e378db02122/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vaughngigataras/.gradle/caches/transforms-4/40bf9171bad0dd4865937e378db02122/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/vaughngigataras/.gradle/caches/transforms-4/8a4be2f42538b7c3e8ca83b20a6a9da6/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/vaughngigataras/.gradle/caches/transforms-4/8a4be2f42538b7c3e8ca83b20a6a9da6/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f35ede8723bb6126d21e0d7496f4107b/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f35ede8723bb6126d21e0d7496f4107b/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/08d53bbeb60706768776515eceef304d/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/08d53bbeb60706768776515eceef304d/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f3ac45de95c96283014bfe5cabd59a6c/transformed/jetified-core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f3ac45de95c96283014bfe5cabd59a6c/transformed/jetified-core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/eae6b3dd7c9d439c7a5449aed4bef5df/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/eae6b3dd7c9d439c7a5449aed4bef5df/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.media:media:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/21a004bb8be2589f96a79a0256150f08/transformed/media-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/21a004bb8be2589f96a79a0256150f08/transformed/media-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/881e6796a54e023d1f58e16bed32732d/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/881e6796a54e023d1f58e16bed32732d/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/vaughngigataras/.gradle/caches/transforms-4/34f1fc1d23dbf1218ee7e3ddb3ecf5fd/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/vaughngigataras/.gradle/caches/transforms-4/34f1fc1d23dbf1218ee7e3ddb3ecf5fd/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ec77d48d5003de42a6912c11bae44f0a/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ec77d48d5003de42a6912c11bae44f0a/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/44a4e60fffffb622a40783c3ce3e6536/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/44a4e60fffffb622a40783c3ce3e6536/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ebbad43a85b81150a5c40b50bd2c819e/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ebbad43a85b81150a5c40b50bd2c819e/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/822ca782837aaaa6c4e91c048e822500/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/822ca782837aaaa6c4e91c048e822500/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9d468704a6286e41600e036012cc16bd/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9d468704a6286e41600e036012cc16bd/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/586d444b6eabfa67103c0aecf3414243/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/586d444b6eabfa67103c0aecf3414243/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/dcb9a402ebc73323087f5fea0fd9abc0/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/dcb9a402ebc73323087f5fea0fd9abc0/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a59d8daf2831dac4eb53334e2ed4546f/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a59d8daf2831dac4eb53334e2ed4546f/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/59c7fd212f837da3983bdef3ff9b2a5f/transformed/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/59c7fd212f837da3983bdef3ff9b2a5f/transformed/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9be6a0a8a4c38ea807f12a3a33ab6d74/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9be6a0a8a4c38ea807f12a3a33ab6d74/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/0f726d90a84e5efa29707b9388db9bd3/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/0f726d90a84e5efa29707b9388db9bd3/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/12a4951dcee871d4f6fbb642218a9a82/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/vaughngigataras/.gradle/caches/transforms-4/12a4951dcee871d4f6fbb642218a9a82/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/790b923bf1091bb9db710d75db3dd0df/transformed/jetified-lifecycle-service-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/790b923bf1091bb9db710d75db3dd0df/transformed/jetified-lifecycle-service-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/5bf5e0ff9bd3cbd000858833e5a3d85f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/5bf5e0ff9bd3cbd000858833e5a3d85f/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/a5f88f75dc2bc8068c38ab09af7fc77c/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/a5f88f75dc2bc8068c38ab09af7fc77c/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/1632d6b886a29abafd4cb226726301fb/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/1632d6b886a29abafd4cb226726301fb/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/1c9e5ecaa0885f3e79f3d45b9416483e/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/1c9e5ecaa0885f3e79f3d45b9416483e/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/27fee745b09d3cbe2efd70a756d7ed77/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/27fee745b09d3cbe2efd70a756d7ed77/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/2c919e40fd31599fd076156409d0892b/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vaughngigataras/.gradle/caches/transforms-4/2c919e40fd31599fd076156409d0892b/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:8:5-44
+MERGED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:8:5-44
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:6:5-44
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:6:5-44
+MERGED from [:iPclBridge:] /Users/vaughngigataras/.gradle/caches/transforms-4/0ebfd0b4042452bf60b906ab71f59393/transformed/jetified-iPclBridge/AndroidManifest.xml:5:5-7:41
+MERGED from [:iPclBridge:] /Users/vaughngigataras/.gradle/caches/transforms-4/0ebfd0b4042452bf60b906ab71f59393/transformed/jetified-iPclBridge/AndroidManifest.xml:5:5-7:41
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:5:5-44
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:5:5-44
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:5:5-44
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:5:5-44
+MERGED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:5:5-7:41
+MERGED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:5:5-7:41
+MERGED from [:ux-server-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/cd74e5bc94961807cab63f68c99d1050/transformed/jetified-ux-server-release-22.01.06.01-0010/AndroidManifest.xml:5:5-7:41
+MERGED from [:ux-server-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/cd74e5bc94961807cab63f68c99d1050/transformed/jetified-ux-server-release-22.01.06.01-0010/AndroidManifest.xml:5:5-7:41
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:20:5-44
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.3] /Users/vaughngigataras/.gradle/caches/transforms-4/cdccecfbf35eb770635d7769d58696d3/transformed/jetified-relinker-1.4.3/AndroidManifest.xml:5:5-43
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.3] /Users/vaughngigataras/.gradle/caches/transforms-4/cdccecfbf35eb770635d7769d58696d3/transformed/jetified-relinker-1.4.3/AndroidManifest.xml:5:5-43
+MERGED from [io.reactivex.rxjava2:rxandroid:2.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/26473664398bb13d936eb6e22561f110/transformed/jetified-rxandroid-2.1.1/AndroidManifest.xml:18:5-43
+MERGED from [io.reactivex.rxjava2:rxandroid:2.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/26473664398bb13d936eb6e22561f110/transformed/jetified-rxandroid-2.1.1/AndroidManifest.xml:18:5-43
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/5a936f228922822e3f07f27273a264de/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/5a936f228922822e3f07f27273a264de/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a3a178f31ce11b97d9a928cef7b2f8cc/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a3a178f31ce11b97d9a928cef7b2f8cc/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f081759231f0f855f4cbcf9b997af0e8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/f081759231f0f855f4cbcf9b997af0e8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/437be36316ded26afb7193d97be7d7a4/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/437be36316ded26afb7193d97be7d7a4/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/4330ef12423e3f48a14b1f7cc49f3e1d/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/4330ef12423e3f48a14b1f7cc49f3e1d/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a02f95629eaafc52e850ec865747d79d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/a02f95629eaafc52e850ec865747d79d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/5cd6a6e07dbc79e413b1cdbedf660318/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/vaughngigataras/.gradle/caches/transforms-4/5cd6a6e07dbc79e413b1cdbedf660318/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/563e08039418d1f2e7b9041364d866a2/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/563e08039418d1f2e7b9041364d866a2/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/0ac3f998c3f2cd8e2b4d1691673b534f/transformed/jetified-tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/0ac3f998c3f2cd8e2b4d1691673b534f/transformed/jetified-tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/6927c0e03fa81ace01fdb87b926af305/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/vaughngigataras/.gradle/caches/transforms-4/6927c0e03fa81ace01fdb87b926af305/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/4ed615304c255fe96f4416689b5df4a7/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/4ed615304c255fe96f4416689b5df4a7/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9353cce32bfdf7f2bf751bed31268fb8/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/9353cce32bfdf7f2bf751bed31268fb8/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ba3a9a72d877e8b88f09c2efb36bb80f/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/vaughngigataras/.gradle/caches/transforms-4/ba3a9a72d877e8b88f09c2efb36bb80f/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:24:5-79
+MERGED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:11:5-79
+MERGED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:11:5-79
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:12:5-79
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:12:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:24:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:5-77
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:15:5-77
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:15:5-77
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:14:5-77
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:25-85
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+permission#com.vantiv.sampleapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+uses-permission#com.vantiv.sampleapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+uses-permission#android.permission.INTERNET
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:10:5-67
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:8:5-67
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:8:5-67
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:7:5-67
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:7:5-67
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:7:5-67
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:10:22-64
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:12:5-71
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:12:22-68
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:13:5-80
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:13:22-77
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:14:5-75
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:14:22-72
+uses-permission#android.permission.BLUETOOTH
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:15:5-68
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:9:5-68
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:9:5-68
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:8:5-68
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:8:5-68
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:8:5-68
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:8:5-68
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:15:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:16:5-74
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:10:5-74
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:10:5-74
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:11:5-74
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:11:5-74
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:16:22-71
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:17:5-76
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:11:5-76
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:11:5-76
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:9:5-76
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:9:5-76
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:9:5-76
+MERGED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:17:22-73
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:18:5-20:58
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:12:5-73
+MERGED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:12:5-73
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:10:5-73
+MERGED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:10:5-73
+	android:usesPermissionFlags
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:20:9-55
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:19:9-57
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:21:5-23:38
+	android:maxSdkVersion
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:23:9-35
+	android:name
+		ADDED from [:roamreaderunifiedapi-2.5.3.100-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/AndroidManifest.xml:22:9-65
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+IMPLIED from /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/AndroidManifest.xml:2:1-31:12 reason: com.roam.roamreaderunifiedapi requested WRITE_EXTERNAL_STORAGE
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:13:5-81
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:13:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:14:5-79
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:14:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:16:5-94
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:16:22-91
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:17:5-77
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:17:22-74
+uses-permission#android.permission.CAMERA
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:18:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:22:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:22:5-65
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:18:22-62
+uses-feature#android.hardware.usb.host
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:20:5-62
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:20:19-59
+uses-feature#android.hardware.camera
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:21:5-60
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:25:5-27:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:25:5-27:36
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:21:19-57
+service#com.ingenico.pclservice.PclService
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:27:9-29:63
+	android:foregroundServiceType
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:29:13-60
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:28:13-62
+service#com.ingenico.pclservice.BluetoothService
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:30:9-32:63
+	android:foregroundServiceType
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:32:13-60
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:31:13-68
+receiver#com.vantiv.triposmobilesdk.IngenicoAxiumBootBroadcastReceiver
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:34:9-41:20
+	android:enabled
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:36:13-35
+	android:exported
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:37:13-37
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:35:13-89
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:38:13-40:29
+receiver#com.vantiv.triposmobilesdk.IngenicoAxiumUxBroadcastReceiver
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:42:9-48:20
+	android:exported
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:44:13-36
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:43:13-87
+intent-filter#action:name:com.ingenico.retail.ux.ACTION_UX_REQUEST
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:45:13-47:29
+action#com.ingenico.retail.ux.ACTION_UX_REQUEST
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:46:17-83
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:46:25-80
+activity#com.vantiv.triposmobilesdk.UsbAccessReceiverTranslucentActivity
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:50:9-67:20
+	android:label
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:55:13-46
+	android:excludeFromRecents
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:53:13-46
+	android:launchMode
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:56:13-44
+	android:noHistory
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:57:13-37
+	android:exported
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:54:13-37
+	android:theme
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:59:13-72
+	android:directBootAware
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:52:13-43
+	android:taskAffinity
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:58:13-76
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:51:13-91
+intent-filter#action:name:android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:60:13-62:29
+action#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:61:17-90
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:61:25-87
+meta-data#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:64:13-66:57
+	android:resource
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:66:17-54
+	android:name
+		ADDED from [:triposmobilesdk-release:] /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/AndroidManifest.xml:65:17-79
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:13:5-76
+	android:name
+		ADDED from [:PclServiceLib_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/a4d1838626d4ea129d09c67de296e0ba/transformed/jetified-PclServiceLib_2.21.02/AndroidManifest.xml:13:22-73
+uses-permission#android.permission.CHANGE_WIFI_MULTICAST_STATE
+ADDED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:10:5-86
+	android:name
+		ADDED from [:PclUtilities_2.21.02:] /Users/vaughngigataras/.gradle/caches/transforms-4/26af41f0508043a491cf3a2a783736b0/transformed/jetified-PclUtilities_2.21.02/AndroidManifest.xml:10:22-83
+uses-permission#com.ingenico.retail.ux
+ADDED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:9:5-62
+	android:name
+		ADDED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:9:22-59
+uses-permission#android.permission.REORDER_TASKS
+ADDED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:10:5-72
+	android:name
+		ADDED from [:retail-types-release-22.01.06.01-0010:] /Users/vaughngigataras/.gradle/caches/transforms-4/69df1ee67f7dcbe4c0b40aade98f7355/transformed/jetified-retail-types-release-22.01.06.01-0010/AndroidManifest.xml:10:22-69
+uses-feature#android.hardware.camera.front
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:29:9-53
+uses-feature#android.hardware.camera.autofocus
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:33:5-35:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:35:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:34:9-57
+uses-feature#android.hardware.camera.flash
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:36:5-38:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:38:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:37:9-53
+uses-feature#android.hardware.screen.landscape
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:39:5-41:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:41:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:40:9-57
+uses-feature#android.hardware.wifi
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:42:5-44:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:44:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:43:9-45
+activity#com.journeyapps.barcodescanner.CaptureActivity
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:47:9-53:63
+	android:screenOrientation
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:50:13-56
+	android:clearTaskOnLaunch
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:49:13-45
+	android:stateNotNeeded
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:51:13-42
+	android:windowSoftInputMode
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:53:13-60
+	android:theme
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:52:13-54
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:48:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

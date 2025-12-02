@@ -1,0 +1,48 @@
+com.vantiv.sampleapp-jetified-customview-poolingcontainer-1.0.0-0 /Users/vaughngigataras/.gradle/caches/transforms-4/08d53bbeb60706768776515eceef304d/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.vantiv.sampleapp-jetified-tracing-ktx-1.2.0-1 /Users/vaughngigataras/.gradle/caches/transforms-4/0ac3f998c3f2cd8e2b4d1691673b534f/transformed/jetified-tracing-ktx-1.2.0/res
+com.vantiv.sampleapp-lifecycle-livedata-core-2.6.2-2 /Users/vaughngigataras/.gradle/caches/transforms-4/1632d6b886a29abafd4cb226726301fb/transformed/lifecycle-livedata-core-2.6.2/res
+com.vantiv.sampleapp-lifecycle-runtime-2.6.2-3 /Users/vaughngigataras/.gradle/caches/transforms-4/1c9e5ecaa0885f3e79f3d45b9416483e/transformed/lifecycle-runtime-2.6.2/res
+com.vantiv.sampleapp-jetified-triposmobilesdk-release-4 /Users/vaughngigataras/.gradle/caches/transforms-4/210f7707781abb682b8b264ea7de0cd1/transformed/jetified-triposmobilesdk-release/res
+com.vantiv.sampleapp-media-1.0.0-5 /Users/vaughngigataras/.gradle/caches/transforms-4/21a004bb8be2589f96a79a0256150f08/transformed/media-1.0.0/res
+com.vantiv.sampleapp-jetified-zxing-android-embedded-4.3.0-6 /Users/vaughngigataras/.gradle/caches/transforms-4/26c33e176c077d525a543fc4b41637f5/transformed/jetified-zxing-android-embedded-4.3.0/res
+com.vantiv.sampleapp-jetified-lifecycle-viewmodel-savedstate-2.6.2-7 /Users/vaughngigataras/.gradle/caches/transforms-4/27fee745b09d3cbe2efd70a756d7ed77/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/res
+com.vantiv.sampleapp-jetified-savedstate-1.2.1-8 /Users/vaughngigataras/.gradle/caches/transforms-4/2c919e40fd31599fd076156409d0892b/transformed/jetified-savedstate-1.2.1/res
+com.vantiv.sampleapp-work-runtime-2.10.0-9 /Users/vaughngigataras/.gradle/caches/transforms-4/343e900a3ac00924045a82c37b35d069/transformed/work-runtime-2.10.0/res
+com.vantiv.sampleapp-transition-1.5.0-10 /Users/vaughngigataras/.gradle/caches/transforms-4/34f1fc1d23dbf1218ee7e3ddb3ecf5fd/transformed/transition-1.5.0/res
+com.vantiv.sampleapp-jetified-rba_sdk-11 /Users/vaughngigataras/.gradle/caches/transforms-4/382535e3005990c5425efbf73b903638/transformed/jetified-rba_sdk/res
+com.vantiv.sampleapp-jetified-profileinstaller-1.4.0-12 /Users/vaughngigataras/.gradle/caches/transforms-4/38de0ce94f0daf4efdf5b0f70ec0ac3a/transformed/jetified-profileinstaller-1.4.0/res
+com.vantiv.sampleapp-jetified-viewpager2-1.1.0-beta02-13 /Users/vaughngigataras/.gradle/caches/transforms-4/40bf9171bad0dd4865937e378db02122/transformed/jetified-viewpager2-1.1.0-beta02/res
+com.vantiv.sampleapp-sqlite-framework-2.4.0-14 /Users/vaughngigataras/.gradle/caches/transforms-4/4ed615304c255fe96f4416689b5df4a7/transformed/sqlite-framework-2.4.0/res
+com.vantiv.sampleapp-core-runtime-2.2.0-15 /Users/vaughngigataras/.gradle/caches/transforms-4/563e08039418d1f2e7b9041364d866a2/transformed/core-runtime-2.2.0/res
+com.vantiv.sampleapp-lifecycle-livedata-2.6.2-16 /Users/vaughngigataras/.gradle/caches/transforms-4/5bf5e0ff9bd3cbd000858833e5a3d85f/transformed/lifecycle-livedata-2.6.2/res
+com.vantiv.sampleapp-room-runtime-2.6.1-17 /Users/vaughngigataras/.gradle/caches/transforms-4/5f683f60d385bdaf569b58541caef3ce/transformed/room-runtime-2.6.1/res
+com.vantiv.sampleapp-jetified-startup-runtime-1.1.1-18 /Users/vaughngigataras/.gradle/caches/transforms-4/67b6ba71914581bf6871cbe5c7052380/transformed/jetified-startup-runtime-1.1.1/res
+com.vantiv.sampleapp-jetified-tracing-1.2.0-19 /Users/vaughngigataras/.gradle/caches/transforms-4/6927c0e03fa81ace01fdb87b926af305/transformed/jetified-tracing-1.2.0/res
+com.vantiv.sampleapp-work-runtime-ktx-2.10.0-20 /Users/vaughngigataras/.gradle/caches/transforms-4/721f0911c0fc7e3fe1c470eadd379d07/transformed/work-runtime-ktx-2.10.0/res
+com.vantiv.sampleapp-constraintlayout-2.2.1-21 /Users/vaughngigataras/.gradle/caches/transforms-4/77c64cc9e4af3417ee10e761ff28e8e7/transformed/constraintlayout-2.2.1/res
+com.vantiv.sampleapp-jetified-lifecycle-service-2.6.2-22 /Users/vaughngigataras/.gradle/caches/transforms-4/790b923bf1091bb9db710d75db3dd0df/transformed/jetified-lifecycle-service-2.6.2/res
+com.vantiv.sampleapp-jetified-roamreaderunifiedapi-2.5.3.100-release-23 /Users/vaughngigataras/.gradle/caches/transforms-4/804410f010ac456c62fe9adff4cc246d/transformed/jetified-roamreaderunifiedapi-2.5.3.100-release/res
+com.vantiv.sampleapp-coordinatorlayout-1.1.0-24 /Users/vaughngigataras/.gradle/caches/transforms-4/822ca782837aaaa6c4e91c048e822500/transformed/coordinatorlayout-1.1.0/res
+com.vantiv.sampleapp-fragment-1.5.4-25 /Users/vaughngigataras/.gradle/caches/transforms-4/8a4be2f42538b7c3e8ca83b20a6a9da6/transformed/fragment-1.5.4/res
+com.vantiv.sampleapp-sqlite-2.4.0-26 /Users/vaughngigataras/.gradle/caches/transforms-4/9353cce32bfdf7f2bf751bed31268fb8/transformed/sqlite-2.4.0/res
+com.vantiv.sampleapp-material-1.12.0-27 /Users/vaughngigataras/.gradle/caches/transforms-4/9ffae31e00d725d52a74c3a91c9eb2a8/transformed/material-1.12.0/res
+com.vantiv.sampleapp-cardview-1.0.0-28 /Users/vaughngigataras/.gradle/caches/transforms-4/a3a178f31ce11b97d9a928cef7b2f8cc/transformed/cardview-1.0.0/res
+com.vantiv.sampleapp-lifecycle-viewmodel-2.6.2-29 /Users/vaughngigataras/.gradle/caches/transforms-4/a5f88f75dc2bc8068c38ab09af7fc77c/transformed/lifecycle-viewmodel-2.6.2/res
+com.vantiv.sampleapp-recyclerview-1.4.0-30 /Users/vaughngigataras/.gradle/caches/transforms-4/a8815a642d5e47174ad122ac283fce59/transformed/recyclerview-1.4.0/res
+com.vantiv.sampleapp-jetified-annotation-experimental-1.4.1-31 /Users/vaughngigataras/.gradle/caches/transforms-4/ba3a9a72d877e8b88f09c2efb36bb80f/transformed/jetified-annotation-experimental-1.4.1/res
+com.vantiv.sampleapp-core-1.13.0-32 /Users/vaughngigataras/.gradle/caches/transforms-4/c1aff493b5051c69522147ce36e16916/transformed/core-1.13.0/res
+com.vantiv.sampleapp-appcompat-1.7.0-33 /Users/vaughngigataras/.gradle/caches/transforms-4/c6d16850e193ee76ea7ef2ac3f7fbd4d/transformed/appcompat-1.7.0/res
+com.vantiv.sampleapp-jetified-appcompat-resources-1.7.0-34 /Users/vaughngigataras/.gradle/caches/transforms-4/e14a74656817e47507467d13c240df69/transformed/jetified-appcompat-resources-1.7.0/res
+com.vantiv.sampleapp-jetified-emoji2-views-helper-1.3.0-35 /Users/vaughngigataras/.gradle/caches/transforms-4/eae6b3dd7c9d439c7a5449aed4bef5df/transformed/jetified-emoji2-views-helper-1.3.0/res
+com.vantiv.sampleapp-drawerlayout-1.1.1-36 /Users/vaughngigataras/.gradle/caches/transforms-4/ebbad43a85b81150a5c40b50bd2c819e/transformed/drawerlayout-1.1.1/res
+com.vantiv.sampleapp-jetified-emoji2-1.3.0-37 /Users/vaughngigataras/.gradle/caches/transforms-4/ee3db6c1d1cefce6743ddcc933346a89/transformed/jetified-emoji2-1.3.0/res
+com.vantiv.sampleapp-jetified-room-ktx-2.6.1-38 /Users/vaughngigataras/.gradle/caches/transforms-4/ef7d391139e69d9f631f9d8446e9cf3f/transformed/jetified-room-ktx-2.6.1/res
+com.vantiv.sampleapp-jetified-activity-1.8.0-39 /Users/vaughngigataras/.gradle/caches/transforms-4/f35ede8723bb6126d21e0d7496f4107b/transformed/jetified-activity-1.8.0/res
+com.vantiv.sampleapp-jetified-core-ktx-1.13.0-40 /Users/vaughngigataras/.gradle/caches/transforms-4/f3ac45de95c96283014bfe5cabd59a6c/transformed/jetified-core-ktx-1.13.0/res
+com.vantiv.sampleapp-jetified-lifecycle-process-2.6.2-41 /Users/vaughngigataras/.gradle/caches/transforms-4/fa514d1e249140cb9bc1c8789576e35f/transformed/jetified-lifecycle-process-2.6.2/res
+com.vantiv.sampleapp-resValues-42 /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/build/generated/res/resValues/debug
+com.vantiv.sampleapp-packageDebugResources-43 /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.vantiv.sampleapp-packageDebugResources-44 /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.vantiv.sampleapp-debug-45 /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.vantiv.sampleapp-debug-46 /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/debug/res
+com.vantiv.sampleapp-main-47 /Users/vaughngigataras/Desktop/triPOS Mobile SDK/sampleapp/app/src/main/res

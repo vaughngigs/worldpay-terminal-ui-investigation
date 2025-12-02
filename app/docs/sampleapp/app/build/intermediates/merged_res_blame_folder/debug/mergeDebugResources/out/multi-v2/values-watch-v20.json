@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.vantiv.sampleapp-mergeDebugResources-44:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "/Users/vaughngigataras/.gradle/caches/transforms-4/c6d16850e193ee76ea7ef2ac3f7fbd4d/transformed/appcompat-1.7.0/res/values-watch-v20/values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}

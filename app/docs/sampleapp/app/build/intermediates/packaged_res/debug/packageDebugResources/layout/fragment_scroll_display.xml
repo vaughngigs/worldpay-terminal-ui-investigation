@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="8dp"
+    android:orientation="vertical">
+
+    <!-- Item entry -->
+    <EditText
+        android:id="@+id/editItemName"
+        style="@style/large_text"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edittext_background_style"
+        android:hint="@string/item_name"
+        android:inputType="none"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:cursorVisible="true"
+        android:imeOptions="actionNext"
+        tools:ignore="Autofill"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+        <EditText
+            android:id="@+id/editItemSubTotal"
+            style="@style/large_text"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/edittext_background_style"
+            android:hint="@string/sub_total"
+            android:inputType="numberDecimal"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="0.5"
+            android:imeOptions="actionNext"
+            tools:ignore="Autofill"/>
+
+        <EditText
+            android:id="@+id/editItemTax"
+            style="@style/large_text"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/edittext_background_style"
+            android:hint="@string/tax"
+            android:inputType="numberDecimal"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:layout_weight="0.5"
+            android:imeOptions="actionNext"
+            tools:ignore="Autofill"/>
+
+    </LinearLayout>
+
+
+    <EditText
+        android:id="@+id/editItemTotal"
+        style="@style/large_text"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/edittext_background_style"
+        android:hint="@string/total"
+        android:inputType="numberDecimal"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:imeOptions="actionDone"
+        tools:ignore="Autofill"/>
+
+
+    <!-- Button layout for Start and Append actions -->
+    <RadioGroup
+        android:id="@+id/radioGroup_Mode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/radioButton_Start"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            android:text="@string/start"
+            />
+
+        <RadioButton
+            android:id="@+id/radioButton_Append"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            android:text="@string/append"/>
+
+    </RadioGroup>
+
+    <!-- Submit button to trigger the action -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/button_rounded_background"
+        android:enabled="true"
+        android:text="@string/submit"
+        android:textColor="@color/white" />
+
+    <!-- RecyclerView to display the scrollable items -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/scrollDisPlayRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="@dimen/text_margin"
+        android:nestedScrollingEnabled="true"
+        app:layoutManager="LinearLayoutManager"
+        tools:listitem="@layout/item_scroll_line" />
+
+    <!-- Divider line -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/light_grey"/>
+
+    <!-- TextViews for displaying totals -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+    <TextView
+        android:id="@+id/textSubTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.5"
+        style="@style/large_text"
+        android:text="@string/sub_total"
+       />
+        <TextView
+            android:id="@+id/textSubTotal_Value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            style="@style/large_text"
+            android:text="@string/empty"
+            />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+    <TextView
+        android:id="@+id/textTax"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/large_text"
+        android:text="@string/tax"
+        android:layout_weight="0.5"
+
+        />
+
+        <TextView
+            android:id="@+id/textTax_Value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/large_text"
+            android:layout_weight="0.5"
+
+            android:text="@string/empty"
+            />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+    <TextView
+        android:id="@+id/textTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/large_text"
+        android:text="@string/total"
+        android:layout_weight="0.5"
+
+        />
+    <TextView
+        android:id="@+id/textTotal_Value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/large_text"
+        android:layout_weight="0.5"
+        android:text="@string/empty"
+       />
+
+</LinearLayout>
+</LinearLayout>

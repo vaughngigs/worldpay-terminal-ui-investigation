@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.vantiv.sampleapp-mergeDebugResources-44:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "/Users/vaughngigataras/.gradle/caches/transforms-4/c6d16850e193ee76ea7ef2ac3f7fbd4d/transformed/appcompat-1.7.0/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

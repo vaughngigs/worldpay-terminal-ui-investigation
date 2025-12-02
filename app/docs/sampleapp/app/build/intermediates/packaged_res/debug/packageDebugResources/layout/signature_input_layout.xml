@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/heading_tv"
+        style="@style/xlarge_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/terms_and_conditions_heading"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/subheading_tv"
+        style="@style/large_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/terms_and_conditions_subheading"
+        android:textColor="@color/red"
+        android:textStyle="italic" />
+
+    <TextView
+        android:id="@+id/terms_and_conditions_tv"
+        style="@style/medium_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/terms_and_conditions"
+        android:textStyle="italic" />
+
+    <TextView
+        android:id="@+id/sign_below_tv"
+        style="@style/medium_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/please_sign_below"
+        android:textStyle="italic" />
+
+    <LinearLayout
+        android:id="@+id/signature_container"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@color/light_grey"
+        android:backgroundTint="@color/light_grey"
+        android:backgroundTintMode="src_in"
+        android:foreground="@drawable/gray_border"
+        android:orientation="vertical"
+        android:padding="2dp"></LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/done_button"
+            style="@style/btn_style"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:text="@string/done" />
+
+        <Button
+            android:id="@+id/clear_button"
+            style="@style/btn_style"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:text="@string/btn_clear" />
+
+        <Button
+            android:id="@+id/cancel_button"
+            style="@style/btn_style"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:text="@string/cancel" />
+    </LinearLayout>
+
+</LinearLayout>

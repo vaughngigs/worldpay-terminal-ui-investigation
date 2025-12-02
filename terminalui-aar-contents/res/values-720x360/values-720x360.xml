@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pinpad_top">397dp</dimen>
+    <dimen name="pinpad_width">360dp</dimen>
+</resources>
